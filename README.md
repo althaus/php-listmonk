@@ -19,3 +19,14 @@ Packagist is not available yet, so use composer vcs.
   }
 }
 ```
+
+## Credits
+
+This project is an independently maintained fork of
+[junisan/php-listmonk](https://github.com/junisan/php-listmonk),
+originally developed by Juan Nicolás in 2023.
+
+## License
+
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
