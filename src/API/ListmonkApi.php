@@ -2,12 +2,12 @@
 
 namespace Althaus\Listmonk\API;
 
-use GuzzleHttp\Client;
-use GuzzleHttp\Exception\GuzzleException;
 use Althaus\Listmonk\Exceptions\ApiClientException;
 use Althaus\Listmonk\Exceptions\ApiException;
 use Althaus\Listmonk\Exceptions\ApiServerException;
+use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ClientException;
+use GuzzleHttp\Exception\GuzzleException;
 use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Exception\ServerException;
 use GuzzleHttp\Exception\TransferException;
@@ -20,7 +20,7 @@ class ListmonkApi
     private string $username;
     private string $password;
 
-    public function __construct(string $url, ?string $username = null, ?string $password = null, ClientInterface $client = null)
+    public function __construct(string $url, ?string $username = null, ?string $password = null, ?ClientInterface $client = null)
     {
         $this->url = $url;
         $this->username = $username;
