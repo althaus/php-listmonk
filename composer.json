@@ -24,13 +24,11 @@
   ],
   "homepage": "https://github.com/althaus/php-listmonk",
   "require": {
-    "php": ">=7.4",
-    "ext-json": "*",
+    "php": "^8.4",
     "guzzlehttp/guzzle": "^7.5"
   },
   "require-dev": {
-    "ext-dom": "*",
-    "phpunit/phpunit": "^9.5"
+    "phpunit/phpunit": "^13.5"
   },
   "autoload": {
     "psr-4": {
@@ -43,9 +41,6 @@
     }
   },
   "config": {
-    "platform": {
-      "php": "7.4"
-    },
     "sort-packages": true
   },
   "scripts": {
