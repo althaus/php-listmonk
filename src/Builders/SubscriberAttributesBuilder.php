@@ -1,8 +1,8 @@
 <?php
 
-namespace Junisan\ListmonkApi\Builders;
+namespace Althaus\Listmonk\Builders;
 
-use Junisan\ListmonkApi\Models\SubscriberAttributesModel;
+use Althaus\Listmonk\Models\SubscriberAttributesModel;
 
 class SubscriberAttributesBuilder
 {

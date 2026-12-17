@@ -1,6 +1,6 @@
 <?php
 
-namespace Junisan\ListmonkApi\Models\Utils;
+namespace Althaus\Listmonk\Models\Utils;
 
 trait IdModelTrait
 {

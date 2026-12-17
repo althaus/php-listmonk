@@ -1,9 +1,9 @@
 <?php
 
-namespace Junisan\ListmonkApi\Builders;
+namespace Althaus\Listmonk\Builders;
 
 use DateTime;
-use Junisan\ListmonkApi\Models\SubscriberModel;
+use Althaus\Listmonk\Models\SubscriberModel;
 
 class SubscriberBuilder
 {

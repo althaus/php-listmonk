@@ -1,11 +1,11 @@
 <?php
 
-namespace Junisan\ListmonkApi\UseCases\Lists;
+namespace Althaus\Listmonk\UseCases\Lists;
 
-use Junisan\ListmonkApi\Builders\ListBuilder;
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Exceptions\ApiClientException;
-use Junisan\ListmonkApi\Models\ListModel;
+use Althaus\Listmonk\Builders\ListBuilder;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Exceptions\ApiClientException;
+use Althaus\Listmonk\Models\ListModel;
 
 class GetListById
 {

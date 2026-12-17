@@ -1,6 +1,6 @@
 <?php
 
-namespace Junisan\ListmonkApi\Exceptions;
+namespace Althaus\Listmonk\Exceptions;
 
 class ApiException extends \Exception
 {

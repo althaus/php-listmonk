@@ -1,6 +1,6 @@
 <?php
 
-namespace Junisan\ListmonkApi\Models;
+namespace Althaus\Listmonk\Models;
 
 class SubscriberAttributesModel
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Junisan\ListmonkApi\Builders;
+namespace Althaus\Listmonk\Builders;
 
 use DateTime;
-use Junisan\ListmonkApi\Models\ListModel;
-use Junisan\ListmonkApi\Models\ListSubscriptionModel;
+use Althaus\Listmonk\Models\ListModel;
+use Althaus\Listmonk\Models\ListSubscriptionModel;
 
 class ListBuilder
 {

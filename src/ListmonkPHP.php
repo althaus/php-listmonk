@@ -1,12 +1,12 @@
 <?php
 
-namespace Junisan\ListmonkApi;
+namespace Althaus\Listmonk;
 
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\API\ListmonkCampaignsApi;
-use Junisan\ListmonkApi\API\ListmonkListsApi;
-use Junisan\ListmonkApi\API\ListmonkSubscriberApi;
-use Junisan\ListmonkApi\API\ListmonkTransactionalMessageApi;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\API\ListmonkCampaignsApi;
+use Althaus\Listmonk\API\ListmonkListsApi;
+use Althaus\Listmonk\API\ListmonkSubscriberApi;
+use Althaus\Listmonk\API\ListmonkTransactionalMessageApi;
 use Psr\Http\Client\ClientInterface;
 
 class ListmonkPHP

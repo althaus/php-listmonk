@@ -1,9 +1,9 @@
 <?php
 
-namespace Junisan\ListmonkApi\UseCases\Campaigns;
+namespace Althaus\Listmonk\UseCases\Campaigns;
 
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Exceptions\ApiClientException;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Exceptions\ApiClientException;
 
 class PreviewCampaign
 {

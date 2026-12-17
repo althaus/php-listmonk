@@ -1,18 +1,28 @@
 {
-  "name": "junisan/php-listmonk",
-  "description": "Listmonk API Implementation in PHP",
-  "version": "0.1",
-  "homepage": "https://github.com/junisan/php-listmonk",
+  "name": "althaus/php-listmonk",
+  "description": "PHP client for the listmonk API",
   "license": "MIT",
+  "type": "library",
+  "keywords": [
+    "listmonk",
+    "api",
+    "newsletter",
+    "transactional-email"
+  ],
   "authors": [
+    {
+      "name": "Matthias Althaus",
+      "homepage": "https://althaus.it",
+      "role": "Maintainer"
+    },
     {
       "name": "Juan Nicolás",
       "email": "juan.nicosan@gmail.com",
       "homepage": "https://www.juannicolas.eu",
-      "role": "Developer"
+      "role": "Original Author"
     }
   ],
-  "type": "library",
+  "homepage": "https://github.com/althaus/php-listmonk",
   "require": {
     "php": ">=7.4",
     "ext-json": "*",
@@ -24,18 +34,19 @@
   },
   "autoload": {
     "psr-4": {
-      "Junisan\\ListmonkApi\\": "src/"
+      "Althaus\\Listmonk\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Junisan\\ListmonkApi\\Tests\\": "tests"
+      "Althaus\\Listmonk\\Tests\\": "tests/"
     }
   },
   "config": {
     "platform": {
       "php": "7.4"
-    }
+    },
+    "sort-packages": true
   },
   "scripts": {
     "test": "phpunit tests/",

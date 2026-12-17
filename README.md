@@ -11,11 +11,11 @@ Packagist is not available yet, so use composer vcs.
   "repositories": [
     {
       "type": "git",
-      "url": "https://github.com/junisan/php-listmonk.git"
+      "url": "https://github.com/althaus/php-listmonk.git"
     }
   ],
   "require": {
-    "junisan/php-listmonk": "^0.1"
+    "althaus/php-listmonk": "^0.1"
   }
 }
 ```

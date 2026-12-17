@@ -1,9 +1,9 @@
 <?php
 
-namespace Junisan\ListmonkApi\UseCases\Transactional;
+namespace Althaus\Listmonk\UseCases\Transactional;
 
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Models\TransactionalMessageModel;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Models\TransactionalMessageModel;
 
 class SendTransactionalMessage
 {

@@ -1,18 +1,18 @@
 <?php
 
-namespace Junisan\ListmonkApi\API;
+namespace Althaus\Listmonk\API;
 
-use Junisan\ListmonkApi\Builders\ListBuilder;
-use Junisan\ListmonkApi\Builders\SubscriberAttributesBuilder;
-use Junisan\ListmonkApi\Builders\SubscriberBuilder;
-use Junisan\ListmonkApi\Models\ListModel;
-use Junisan\ListmonkApi\Models\PaginatorModel;
-use Junisan\ListmonkApi\Models\SubscriberModel;
-use Junisan\ListmonkApi\UseCases\Subscribers\CreateSubscriber;
-use Junisan\ListmonkApi\UseCases\Subscribers\GetAllSubscribers;
-use Junisan\ListmonkApi\UseCases\Subscribers\GetSubscriberByEmail;
-use Junisan\ListmonkApi\UseCases\Subscribers\GetSubscriberById;
-use Junisan\ListmonkApi\UseCases\Subscribers\UpdateSubscriberLists;
+use Althaus\Listmonk\Builders\ListBuilder;
+use Althaus\Listmonk\Builders\SubscriberAttributesBuilder;
+use Althaus\Listmonk\Builders\SubscriberBuilder;
+use Althaus\Listmonk\Models\ListModel;
+use Althaus\Listmonk\Models\PaginatorModel;
+use Althaus\Listmonk\Models\SubscriberModel;
+use Althaus\Listmonk\UseCases\Subscribers\CreateSubscriber;
+use Althaus\Listmonk\UseCases\Subscribers\GetAllSubscribers;
+use Althaus\Listmonk\UseCases\Subscribers\GetSubscriberByEmail;
+use Althaus\Listmonk\UseCases\Subscribers\GetSubscriberById;
+use Althaus\Listmonk\UseCases\Subscribers\UpdateSubscriberLists;
 
 class ListmonkSubscriberApi
 {

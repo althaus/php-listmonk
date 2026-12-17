@@ -1,15 +1,15 @@
 <?php
 
-namespace Junisan\ListmonkApi\API;
+namespace Althaus\Listmonk\API;
 
-use Junisan\ListmonkApi\Builders\CampaignBuilder;
-use Junisan\ListmonkApi\Models\CampaignModel;
-use Junisan\ListmonkApi\Models\PaginatorModel;
-use Junisan\ListmonkApi\UseCases\Campaigns\ChangeCampaignStatus;
-use Junisan\ListmonkApi\UseCases\Campaigns\CreateCampaign;
-use Junisan\ListmonkApi\UseCases\Campaigns\GetAllCampaigns;
-use Junisan\ListmonkApi\UseCases\Campaigns\GetCampaignById;
-use Junisan\ListmonkApi\UseCases\Campaigns\PreviewCampaign;
+use Althaus\Listmonk\Builders\CampaignBuilder;
+use Althaus\Listmonk\Models\CampaignModel;
+use Althaus\Listmonk\Models\PaginatorModel;
+use Althaus\Listmonk\UseCases\Campaigns\ChangeCampaignStatus;
+use Althaus\Listmonk\UseCases\Campaigns\CreateCampaign;
+use Althaus\Listmonk\UseCases\Campaigns\GetAllCampaigns;
+use Althaus\Listmonk\UseCases\Campaigns\GetCampaignById;
+use Althaus\Listmonk\UseCases\Campaigns\PreviewCampaign;
 
 class ListmonkCampaignsApi
 {

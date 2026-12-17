@@ -1,6 +1,6 @@
 <?php
 
-namespace Junisan\ListmonkApi\Tests;
+namespace Althaus\Listmonk\Tests;
 
 use PHPUnit\Framework\TestCase;
 

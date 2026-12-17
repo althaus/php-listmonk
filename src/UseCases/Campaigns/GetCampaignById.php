@@ -1,11 +1,11 @@
 <?php
 
-namespace Junisan\ListmonkApi\UseCases\Campaigns;
+namespace Althaus\Listmonk\UseCases\Campaigns;
 
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Builders\CampaignBuilder;
-use Junisan\ListmonkApi\Exceptions\ApiClientException;
-use Junisan\ListmonkApi\Models\CampaignModel;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Builders\CampaignBuilder;
+use Althaus\Listmonk\Exceptions\ApiClientException;
+use Althaus\Listmonk\Models\CampaignModel;
 
 class GetCampaignById
 {

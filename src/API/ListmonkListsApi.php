@@ -1,12 +1,12 @@
 <?php
 
-namespace Junisan\ListmonkApi\API;
+namespace Althaus\Listmonk\API;
 
-use Junisan\ListmonkApi\Builders\ListBuilder;
-use Junisan\ListmonkApi\Models\ListModel;
-use Junisan\ListmonkApi\Models\PaginatorModel;
-use Junisan\ListmonkApi\UseCases\Lists\GetAllLists;
-use Junisan\ListmonkApi\UseCases\Lists\GetListById;
+use Althaus\Listmonk\Builders\ListBuilder;
+use Althaus\Listmonk\Models\ListModel;
+use Althaus\Listmonk\Models\PaginatorModel;
+use Althaus\Listmonk\UseCases\Lists\GetAllLists;
+use Althaus\Listmonk\UseCases\Lists\GetListById;
 
 class ListmonkListsApi
 {

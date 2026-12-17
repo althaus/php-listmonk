@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Junisan\ListmonkApi\UseCases\Subscribers;
+namespace Althaus\Listmonk\UseCases\Subscribers;
 
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Models\ListModel;
-use Junisan\ListmonkApi\Models\SubscriberModel;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Models\ListModel;
+use Althaus\Listmonk\Models\SubscriberModel;
 
 class UpdateSubscriberLists
 {

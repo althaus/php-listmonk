@@ -1,9 +1,9 @@
 <?php
 
-namespace Junisan\ListmonkApi\Models;
+namespace Althaus\Listmonk\Models;
 
-use Junisan\ListmonkApi\Models\Utils\DatesModelTrait;
-use Junisan\ListmonkApi\Models\Utils\IdModelTrait;
+use Althaus\Listmonk\Models\Utils\DatesModelTrait;
+use Althaus\Listmonk\Models\Utils\IdModelTrait;
 
 class ListModel
 {

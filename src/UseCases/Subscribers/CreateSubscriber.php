@@ -1,10 +1,10 @@
 <?php
 
-namespace Junisan\ListmonkApi\UseCases\Subscribers;
+namespace Althaus\Listmonk\UseCases\Subscribers;
 
-use Junisan\ListmonkApi\Builders\SubscriberBuilder;
-use Junisan\ListmonkApi\API\ListmonkApi;
-use Junisan\ListmonkApi\Models\SubscriberModel;
+use Althaus\Listmonk\Builders\SubscriberBuilder;
+use Althaus\Listmonk\API\ListmonkApi;
+use Althaus\Listmonk\Models\SubscriberModel;
 
 class CreateSubscriber
 {

@@ -1,12 +1,12 @@
 <?php
 
-namespace Junisan\ListmonkApi\API;
+namespace Althaus\Listmonk\API;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\GuzzleException;
-use Junisan\ListmonkApi\Exceptions\ApiClientException;
-use Junisan\ListmonkApi\Exceptions\ApiException;
-use Junisan\ListmonkApi\Exceptions\ApiServerException;
+use Althaus\Listmonk\Exceptions\ApiClientException;
+use Althaus\Listmonk\Exceptions\ApiException;
+use Althaus\Listmonk\Exceptions\ApiServerException;
 use GuzzleHttp\Exception\ClientException;
 use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Exception\ServerException;
